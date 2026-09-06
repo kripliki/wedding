@@ -224,6 +224,15 @@
   .details-head h2{font-size:clamp(1.8rem,4vw,2.6rem); margin-top:0.6rem;}
   .cards{display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;}
   @media (max-width:700px){.cards{grid-template-columns:1fr;}}
+  .cards-single{grid-template-columns:1fr; max-width:520px; margin:0 auto;}
+  .program-group{margin-bottom:2.6rem;}
+  .program-group:last-child{margin-bottom:0;}
+  .program-label{
+    text-align:center; font-style:italic; color:var(--clay);
+    font-size:1.15rem; margin-bottom:1.4rem;
+  }
+  .schedule .program-label{margin-top:3rem;}
+  .schedule .program-label:first-of-type{margin-top:0;}
   .card{
     border:1px solid rgba(184,134,15,0.3); padding:2.2rem;
     background:linear-gradient(180deg, rgba(217,102,143,0.07), transparent);
@@ -425,24 +434,42 @@
   <div class="wrap">
     <div class="details-head reveal">
       <p class="eyebrow" data-i18n="details.eyebrow">The day</p>
-      <h2 data-i18n="details.heading">Ceremony &amp; Reception</h2>
+      <h2 data-i18n="details.heading">Morning &amp; Afternoon Program</h2>
     </div>
-    <div class="cards">
-      <div class="card reveal">
-        <span class="eyebrow" data-i18n="card1.time">5:00 PM</span>
-        <h3 data-i18n="card1.title">Ceremony</h3>
-        <p data-i18n="card1.venue">Peter &amp; Wendy's Home — Garden Terrace</p>
-        <p>123 Ban Dung Road, Udon Thani, Thailand</p>
-        <p data-i18n="card1.note">Seating begins at 4:30. Please arrive a little early to find parking and get settled.</p>
-        <a class="btn-line" href="https://maps.google.com/?q=Udon+Thani+Thailand" target="_blank" rel="noopener" data-i18n="link.map">View on map →</a>
+
+    <div class="program-group">
+      <h3 class="program-label reveal" data-i18n="details.morningLabel">Morning Program</h3>
+      <div class="cards cards-single">
+        <div class="card reveal">
+          <span class="eyebrow" data-i18n="card0.time">9:00 AM</span>
+          <h3 data-i18n="card0.title">Thai Traditional Ceremony</h3>
+          <p data-i18n="card0.venue">Peter &amp; Wendy's Home — Garden Terrace</p>
+          <p>123 Ban Dung Road, Udon Thani, Thailand</p>
+          <p data-i18n="card0.note">Monk blessing, the Khan Maak procession, and the water-pouring ceremony with family and close friends.</p>
+          <a class="btn-line" href="https://maps.google.com/?q=Udon+Thani+Thailand" target="_blank" rel="noopener" data-i18n="link.map">View on map →</a>
+        </div>
       </div>
-      <div class="card reveal">
-        <span class="eyebrow" data-i18n="card2.time">6:30 PM</span>
-        <h3 data-i18n="card2.title">Reception</h3>
-        <p data-i18n="card2.venue">Peter &amp; Wendy's Home — Courtyard &amp; Garden</p>
-        <p data-i18n="card2.address">Same address — just follow the string lights</p>
-        <p data-i18n="card2.note">Dinner, dancing, and a playlist three years in the making.</p>
-        <a class="btn-line" href="https://maps.google.com/?q=Udon+Thani+Thailand" target="_blank" rel="noopener" data-i18n="link.map">View on map →</a>
+    </div>
+
+    <div class="program-group">
+      <h3 class="program-label reveal" data-i18n="details.afternoonLabel">Afternoon Program</h3>
+      <div class="cards">
+        <div class="card reveal">
+          <span class="eyebrow" data-i18n="card1.time">5:00 PM</span>
+          <h3 data-i18n="card1.title">Ceremony</h3>
+          <p data-i18n="card1.venue">Peter &amp; Wendy's Home — Garden Terrace</p>
+          <p>123 Ban Dung Road, Udon Thani, Thailand</p>
+          <p data-i18n="card1.note">Seating begins at 4:30. Please arrive a little early to find parking and get settled.</p>
+          <a class="btn-line" href="https://maps.google.com/?q=Udon+Thani+Thailand" target="_blank" rel="noopener" data-i18n="link.map">View on map →</a>
+        </div>
+        <div class="card reveal">
+          <span class="eyebrow" data-i18n="card2.time">6:30 PM</span>
+          <h3 data-i18n="card2.title">Reception</h3>
+          <p data-i18n="card2.venue">Peter &amp; Wendy's Home — Courtyard &amp; Garden</p>
+          <p data-i18n="card2.address">Same address — just follow the string lights</p>
+          <p data-i18n="card2.note">Dinner, dancing, and a playlist three years in the making.</p>
+          <a class="btn-line" href="https://maps.google.com/?q=Udon+Thani+Thailand" target="_blank" rel="noopener" data-i18n="link.map">View on map →</a>
+        </div>
       </div>
     </div>
   </div>
@@ -452,8 +479,39 @@
   <div class="wrap">
     <div class="details-head reveal">
       <p class="eyebrow" data-i18n="schedule.eyebrow">Running order</p>
-      <h2 data-i18n="schedule.heading">Schedule of the Evening</h2>
+      <h2 data-i18n="schedule.heading">Schedule of the Day</h2>
     </div>
+
+    <h3 class="program-label reveal" data-i18n="schedule.morningLabel">Morning Program</h3>
+    <div class="timeline">
+      <div class="t-item reveal">
+        <div class="t-time" data-i18n="m1.time">9:00 AM</div>
+        <div class="t-label" data-i18n="m1.label">Monk blessing ceremony</div>
+        <div class="t-note" data-i18n="m1.note">Buddhist monks chant blessings for the couple.</div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-time" data-i18n="m2.time">9:45 AM</div>
+        <div class="t-label" data-i18n="m2.label">Khan Maak procession</div>
+        <div class="t-note" data-i18n="m2.note">The groom's procession arrives with the traditional money tree.</div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-time" data-i18n="m3.time">10:15 AM</div>
+        <div class="t-label" data-i18n="m3.label">Sin Sod presentation</div>
+        <div class="t-note" data-i18n="m3.note">The dowry is presented to Wendy's family.</div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-time" data-i18n="m4.time">10:45 AM</div>
+        <div class="t-label" data-i18n="m4.label">Rod Nam Sang — water blessing</div>
+        <div class="t-note" data-i18n="m4.note">Family and guests bless the couple by pouring water over their hands.</div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-time" data-i18n="m5.time">12:00 PM</div>
+        <div class="t-label" data-i18n="m5.label">Lunch break</div>
+        <div class="t-note" data-i18n="m5.note">A pause before the afternoon program begins.</div>
+      </div>
+    </div>
+
+    <h3 class="program-label reveal" data-i18n="schedule.afternoonLabel">Afternoon Program</h3>
     <div class="timeline">
       <div class="t-item reveal">
         <div class="t-time" data-i18n="t1.time">4:30 PM</div>
@@ -578,14 +636,23 @@
       "story.p1":"We met in Udon Thani three years ago, right at the start of the rainy season — Peter had come all the way from Pattaya, and two days together turned into an invitation to Bangkok before he knew it. Then he had to fly back to the Czech Republic, and for five months we called each other every single day until he came back to Udon Thani.",
       "story.p2":"What followed was years of going back and forth between Thailand and the Czech Republic — three months here, five months there — until we finally bought a house and made it ours. This September, right there in that same house, we'd love nothing more than to have you with us when we make it official.",
       "details.eyebrow":"The day",
-      "details.heading":"Ceremony & Reception",
+      "details.heading":"Morning & Afternoon Program",
+      "details.morningLabel":"Morning Program","details.afternoonLabel":"Afternoon Program",
+      "card0.time":"9:00 AM","card0.title":"Thai Traditional Ceremony","card0.venue":"Peter & Wendy's Home — Garden Terrace",
+      "card0.note":"Monk blessing, the Khan Maak procession, and the water-pouring ceremony with family and close friends.",
       "card1.time":"5:00 PM","card1.title":"Ceremony","card1.venue":"Peter & Wendy's Home — Garden Terrace",
       "card1.note":"Seating begins at 4:30. Please arrive a little early to find parking and get settled.",
       "card2.time":"6:30 PM","card2.title":"Reception","card2.venue":"Peter & Wendy's Home — Courtyard & Garden",
       "card2.address":"Same address — just follow the string lights",
       "card2.note":"Dinner, dancing, and a playlist three years in the making.",
       "link.map":"View on map →",
-      "schedule.eyebrow":"Running order","schedule.heading":"Schedule of the Evening",
+      "schedule.eyebrow":"Running order","schedule.heading":"Schedule of the Day",
+      "schedule.morningLabel":"Morning Program","schedule.afternoonLabel":"Afternoon Program",
+      "m1.time":"9:00 AM","m1.label":"Monk blessing ceremony","m1.note":"Buddhist monks chant blessings for the couple.",
+      "m2.time":"9:45 AM","m2.label":"Khan Maak procession","m2.note":"The groom's procession arrives with the traditional money tree.",
+      "m3.time":"10:15 AM","m3.label":"Sin Sod presentation","m3.note":"The dowry is presented to Wendy's family.",
+      "m4.time":"10:45 AM","m4.label":"Rod Nam Sang — water blessing","m4.note":"Family and guests bless the couple by pouring water over their hands.",
+      "m5.time":"12:00 PM","m5.label":"Lunch break","m5.note":"A pause before the afternoon program begins.",
       "t1.time":"4:30 PM","t1.label":"Guests seated","t1.note":"Welcome drinks in the garden as everyone arrives.",
       "t2.time":"5:00 PM","t2.note":"Under the arch, in our garden.",
       "t3.time":"5:45 PM","t3.label":"Cocktail hour","t3.note":"Drinks in the courtyard while we take photos.",
@@ -615,14 +682,23 @@
       "story.p1":"เราพบกันที่อุดรธานีเมื่อสามปีก่อน ในช่วงต้นฤดูฝนพอดี ปีเตอร์เดินทางมาไกลจากพัทยา และสองวันที่ได้อยู่ด้วยกันก็กลายเป็นคำชวนไปกรุงเทพฯ โดยไม่ทันตั้งตัว จากนั้นเขาต้องบินกลับไปสาธารณรัฐเช็ก และเราโทรหากันทุกวันนานถึงห้าเดือนจนกว่าเขาจะกลับมาอุดรธานีอีกครั้ง",
       "story.p2":"หลังจากนั้นก็เป็นช่วงเวลาหลายปีที่เราเดินทางไปมาระหว่างประเทศไทยและสาธารณรัฐเช็ก สามเดือนที่นี่ ห้าเดือนที่นั่น จนในที่สุดเราก็ซื้อบ้านและทำให้มันเป็นของเรา เดือนกันยายนนี้ ที่บ้านหลังเดียวกันนี้ เราอยากให้คุณอยู่ที่นั่นด้วยมากที่สุด ในวันที่เราทำให้มันเป็นทางการ",
       "details.eyebrow":"วันสำคัญ",
-      "details.heading":"พิธีแต่งงานและงานเลี้ยง",
+      "details.heading":"พิธีเช้าและพิธีบ่าย",
+      "details.morningLabel":"พิธีช่วงเช้า","details.afternoonLabel":"พิธีช่วงบ่าย",
+      "card0.time":"9:00 น.","card0.title":"พิธีแต่งงานแบบไทย","card0.venue":"บ้านของปีเตอร์และเวนดี้ — ระเบียงสวน",
+      "card0.note":"พิธีสงฆ์ ขบวนขันหมาก และพิธีรดน้ำสังข์ ร่วมกับครอบครัวและเพื่อนสนิท",
       "card1.time":"17:00 น.","card1.title":"พิธีแต่งงาน","card1.venue":"บ้านของปีเตอร์และเวนดี้ — ระเบียงสวน",
       "card1.note":"เริ่มนั่งตั้งแต่เวลา 16:30 น. กรุณามาถึงก่อนเวลาเล็กน้อยเพื่อหาที่จอดรถและเตรียมตัว",
       "card2.time":"18:30 น.","card2.title":"งานเลี้ยงฉลอง","card2.venue":"บ้านของปีเตอร์และเวนดี้ — ลานบ้านและสวน",
       "card2.address":"ที่อยู่เดียวกัน — เดินตามแสงไฟระยิบระยับไปได้เลย",
       "card2.note":"มื้อค่ำ การเต้นรำ และเพลย์ลิสต์ที่ใช้เวลาสามปีกว่าจะเสร็จ",
       "link.map":"ดูแผนที่ →",
-      "schedule.eyebrow":"กำหนดการ","schedule.heading":"กำหนดการช่วงเย็น",
+      "schedule.eyebrow":"กำหนดการ","schedule.heading":"กำหนดการตลอดวัน",
+      "schedule.morningLabel":"พิธีช่วงเช้า","schedule.afternoonLabel":"พิธีช่วงบ่าย",
+      "m1.time":"9:00 น.","m1.label":"พิธีสงฆ์","m1.note":"พระสงฆ์สวดให้พรแก่คู่บ่าวสาว",
+      "m2.time":"9:45 น.","m2.label":"ขบวนขันหมาก","m2.note":"ขบวนเจ้าบ่าวมาถึงพร้อมต้นขันหมาก",
+      "m3.time":"10:15 น.","m3.label":"พิธีมอบสินสอด","m3.note":"มอบสินสอดแก่ครอบครัวของเวนดี้",
+      "m4.time":"10:45 น.","m4.label":"พิธีรดน้ำสังข์","m4.note":"ญาติผู้ใหญ่และแขกร่วมรดน้ำอวยพรคู่บ่าวสาว",
+      "m5.time":"12:00 น.","m5.label":"พักรับประทานอาหารกลางวัน","m5.note":"พักก่อนเริ่มพิธีช่วงบ่าย",
       "t1.time":"16:30 น.","t1.label":"แขกนั่งประจำที่","t1.note":"เครื่องดื่มต้อนรับในสวนขณะที่ทุกคนทยอยมาถึง",
       "t2.time":"17:00 น.","t2.note":"ใต้ซุ้มประตู ในสวนของเรา",
       "t3.time":"17:45 น.","t3.label":"ช่วงค็อกเทล","t3.note":"เครื่องดื่มที่ลานบ้านระหว่างที่เราถ่ายรูป",
@@ -652,14 +728,23 @@
       "story.p1":"Potkali jsme se v Udon Thani před třemi lety, přesně na začátku období dešťů — Peter přijel až z Pattaye a ze dvou společných dní se dřív, než se nadál, stalo pozvání do Bangkoku. Pak musel odletět zpátky do Česka a my si pět měsíců volali každý den, než se do Udon Thani zase vrátil.",
       "story.p2":"Následovaly roky, kdy jsme cestovali tam a zpátky mezi Thajskem a Českem — tři měsíce tady, pět měsíců tam — až jsme si konečně koupili dům a udělali si ho po svém. Letos v září, přímo v tom samém domě, bychom si nejvíc přáli, abyste byli s námi, až to stvrdíme.",
       "details.eyebrow":"Ten den",
-      "details.heading":"Obřad a hostina",
+      "details.heading":"Dopolední a odpolední program",
+      "details.morningLabel":"Dopolední program","details.afternoonLabel":"Odpolední program",
+      "card0.time":"9:00","card0.title":"Tradiční thajský obřad","card0.venue":"Dům Petra a Wendy — Zahradní terasa",
+      "card0.note":"Požehnání mnichy, průvod Khan Maak a obřad polévání rukou vodou s rodinou a nejbližšími přáteli.",
       "card1.time":"17:00","card1.title":"Obřad","card1.venue":"Dům Petra a Wendy — Zahradní terasa",
       "card1.note":"Usazování začíná v 16:30. Přijďte prosím o něco dříve, abyste našli parkování a usadili se.",
       "card2.time":"18:30","card2.title":"Hostina","card2.venue":"Dům Petra a Wendy — Nádvoří a zahrada",
       "card2.address":"Stejná adresa — stačí jít za světelnými řetězy",
       "card2.note":"Večeře, tanec a playlist, který vznikal tři roky.",
       "link.map":"Zobrazit na mapě →",
-      "schedule.eyebrow":"Program večera","schedule.heading":"Harmonogram večera",
+      "schedule.eyebrow":"Program dne","schedule.heading":"Harmonogram dne",
+      "schedule.morningLabel":"Dopolední program","schedule.afternoonLabel":"Odpolední program",
+      "m1.time":"9:00","m1.label":"Požehnání mnichy","m1.note":"Buddhističtí mniši odříkávají požehnání pro novomanžele.",
+      "m2.time":"9:45","m2.label":"Průvod Khan Maak","m2.note":"Ženichův průvod přichází s tradičním stromem darů.",
+      "m3.time":"10:15","m3.label":"Předání věna (Sin Sod)","m3.note":"Věno je předáno Wendyině rodině.",
+      "m4.time":"10:45","m4.label":"Rod Nam Sang — polévání vodou","m4.note":"Rodina a hosté žehnají novomanželům poléváním rukou vodou.",
+      "m5.time":"12:00","m5.label":"Přestávka na oběd","m5.note":"Pauza před začátkem odpoledního programu.",
       "t1.time":"16:30","t1.label":"Usazení hostů","t1.note":"Uvítací drinky na zahradě, zatímco všichni přicházejí.",
       "t2.time":"17:00","t2.note":"Pod obloukem, na naší zahradě.",
       "t3.time":"17:45","t3.label":"Koktejlová hodinka","t3.note":"Drinky na nádvoří, zatímco se fotíme.",
@@ -716,7 +801,7 @@
   });
 
   // Countdown
-  var weddingDate = new Date('2026-09-12T17:00:00');
+  var weddingDate = new Date('2026-09-12T09:00:00');
   function updateCountdown(){
     var now = new Date();
     var diff = weddingDate - now;
