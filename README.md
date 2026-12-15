@@ -1,43 +1,54 @@
-# Peter & Wendy — Wedding Website
+# Petr & Worarat — Wedding Website
 
-A single-page wedding website for Peter & Wendy's wedding on September 12, 2026, in Udon Thani, Thailand. Built as one self-contained HTML file — no build step, no dependencies to install.
+The website for Petr & Worarat's wedding on **January 17, 2027**, at their home in Udon Thani, Thailand (368 Supalai Pride, Street 7). It gives family and friends everything they need to know about the day.
 
-## Features
+The whole site is a single self-contained `index.html` file: styles, scripts and photos are all inside it. There is no build step and nothing to install.
 
-- Illustrated hero with a countdown timer to the big day
-- Our Story, Ceremony & Reception details, and evening schedule
-- RSVP form (client-side only — see note below)
-- Language switcher: English, Thai (ไทย), and Czech (Čeština)
-- Fully responsive, works on mobile and desktop
+## What's on the site
+
+- **Envelope intro**: guests open a sealed envelope to reveal the invitation
+- **Hero**: names, date, a couple photo and a live countdown (Thailand time, UTC+7)
+- **Our Story**: how we met, the years between Thailand and the Czech Republic, and the house we made our home
+- **Details**: the private morning Thai ceremony (family and close friends) and the afternoon ceremony and reception, with map links
+- **Schedule**: running order for the morning and afternoon programs
+- **Our colours**: the palette from our invitation, for guests who'd like to match
+- **Registry**: a note on gifts
+- **Footer**: `#PetrAndWorarat2027`
+
+## Languages
+
+The site is in **Thai (default)**, **English** and **Czech**. Guests can switch with the flag buttons in the menu.
+
+To send someone a link in a specific language, add `?lang=` to the address:
+
+| Link | Language |
+|---|---|
+| `https://<site-address>/` | Thai |
+| `https://<site-address>/?lang=en` | English |
+| `https://<site-address>/?lang=cs` (or `?lang=cz`) | Czech |
+
+When a guest taps a flag, the address updates to match, so a copied link opens in the same language. Thai text uses the Noto Serif Thai / Noto Sans Thai fonts.
 
 ## Viewing it locally
 
-Just open `index.html` in any browser. An internet connection is needed for the Google Fonts to load correctly.
+Open `index.html` in any browser. You need an internet connection for the Google Fonts.
 
 ## Hosting on GitHub Pages
 
 1. Push this repo to GitHub.
 2. Go to **Settings → Pages**.
-3. Under "Build and deployment", set **Source** to "Deploy from a branch", pick your default branch (e.g. `main`) and the `/ (root)` folder.
-4. Save. Your site will be live at `https://<your-username>.github.io/<repo-name>/` within a minute or two.
+3. Under "Build and deployment", set **Source** to "Deploy from a branch", choose `main` and the `/ (root)` folder.
+4. Save. The site will be live at `https://<your-username>.github.io/<repo-name>/` within a minute or two.
 
-## Important: the RSVP form doesn't send anywhere yet
+After that, every push to `main` updates the live site.
 
-Right now, submitting the RSVP form just shows a thank-you message in the browser — it doesn't email or save the response anywhere. To actually collect RSVPs, you'll need to connect it to a form backend, for example:
+## Editing
 
-- [Formspree](https://formspree.io) — easiest option, works with static sites
-- [Netlify Forms](https://docs.netlify.com/forms/setup/) — if you host on Netlify instead of GitHub Pages
-- A Google Form embedded or linked instead
+Everything lives in `index.html`:
 
-## Customizing
-
-Everything — colors, fonts, text, the wedding date, translations — lives in the single `index.html` file:
-
-- Wedding date/countdown: search for `2026-09-12` in the `<script>` section
-- Colors: the `:root { ... }` block near the top of the `<style>` section
-- Text content: search for `data-i18n` attributes; each has a matching entry in the `translations` object in the `<script>` section (English, Thai, and Czech)
-- Address/map links: search for `Udon Thani` in the Details section
-
-## License
-
-This is your template to use, modify, and share as you like for your wedding.
+- **Text in all three languages**: elements have `data-i18n` keys, and each key has an entry in the `translations` object (`en`, `th`, `cs`) in the `<script>` section. Change the text there, not only in the HTML.
+- **Wedding date / countdown**: search for `2027-01-17` in the `<script>` section.
+- **Times and program**: the `card…` and `m…` / `t…` entries in `translations`.
+- **Address and map links**: search for `Supalai Pride`.
+- **Colours**: the `:root { … }` block at the top of the `<style>` section.
+- **Photos**: they're embedded as `data:image/jpeg;base64,…`. To replace one, swap in a new base64 image, or put an image file next to `index.html` and point `src` at it.
