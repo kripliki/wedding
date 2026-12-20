@@ -9,6 +9,7 @@ The whole site is a single self-contained `index.html` file: styles, scripts and
 - **Envelope intro**: guests open a sealed envelope to reveal the invitation
 - **Hero**: names, date, a couple photo and a live countdown (Thailand time, UTC+7)
 - **Our Story**: how we met, the years between Thailand and the Czech Republic, and the house we made our home
+- **Photos**: polaroid-style snapshots between sections, plus a pair of larger wedding photos
 - **Details**: the private morning Thai ceremony (family and close friends) and the afternoon ceremony and reception, with map links
 - **Schedule**: running order for the morning and afternoon programs
 - **Our colours**: the palette from our invitation, for guests who'd like to match
