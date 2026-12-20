@@ -718,6 +718,8 @@
   env.addEventListener('keydown', function(e){
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openEnvelope(); }
   });
+  // Open on its own if nobody taps it within 5 seconds
+  setTimeout(openEnvelope, 5000);
 
 })();
 </script>
