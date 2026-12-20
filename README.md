@@ -13,7 +13,6 @@ The whole site is a single self-contained `index.html` file: styles, scripts and
 - **Details**: the private morning Thai ceremony (family and close friends) and the afternoon ceremony and reception, with map links
 - **Schedule**: running order for the morning and afternoon programs
 - **Our colours**: the palette from our invitation, for guests who'd like to match
-- **Registry**: a note on gifts
 - **Footer**: `#PetrAndWorarat2027`
 
 ## Languages
