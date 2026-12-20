@@ -53,3 +53,9 @@ Everything lives in `index.html`:
 - **Address and map links**: search for `Supalai Pride`.
 - **Colours**: the `:root { … }` block at the top of the `<style>` section.
 - **Photos**: they're embedded as `data:image/jpeg;base64,…`. To replace one, swap in a new base64 image, or put an image file next to `index.html` and point `src` at it.
+
+## Sharing the link
+
+The live site is **https://kripliki.github.io/wedding/**. To open it in a set language, add `?lang=en` or `?lang=cs`.
+
+When you paste the link into LINE, WhatsApp, Messenger or Facebook, it shows a preview card titled **"Wedding Petr & Worarat"** with `wedding-preview.jpg` as the picture. The card's tags are the `og:` lines at the top of `index.html`. If you move the site to another address, update `og:url` and `og:image` to match. Apps cache previews, so a change can take a while to show up. Facebook's Sharing Debugger can refresh it.
